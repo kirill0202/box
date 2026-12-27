@@ -1,0 +1,12 @@
+(() => {
+  function update() {
+    const original = document.querySelector('[data-framer-name="Coach Message Section"]');
+    if (!original || original.previousElementSibling?.classList.contains('gym-coach')) return;
+    const section = document.createElement('section');
+    section.className = 'gym-coach';
+    section.innerHTML = `<p class="gym-coach-label">НАШ ТРЕНЕР</p><div class="gym-coach-layout"><div class="gym-coach-photo"><img src="assets/school/coach.png" alt="Тренер по боксу Максим Азимов" loading="lazy"></div><div class="gym-coach-content"><h2>ТРЕНИРОВКИ С ВНИМАНИЕМ К КАЖДОМУ</h2><p>Бокс начинается с первого шага. На тренировках мы уделяем внимание технике, поддерживаем друг друга и постепенно становимся сильнее — независимо от возраста и уровня подготовки.</p><h3>МАКСИМ АЗИМОВ</h3><p class="gym-coach-role">Тренер школы бокса</p></div></div>`;
+    original.before(section);
+  }
+  update();
+  new MutationObserver(update).observe(document.body, { childList: true, subtree: true });
+})();
