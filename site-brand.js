@@ -4,6 +4,14 @@
   const icon = new URL('assets/school/logo.jpg', script.src).href;
   function update() {
     if (document.title !== title) document.title = title;
+    let robots = document.head.querySelector('meta[name="robots"][data-indexing-policy]');
+    if (!robots) {
+      robots = document.createElement('meta');
+      robots.name = 'robots';
+      robots.setAttribute('data-indexing-policy', '');
+      document.head.append(robots);
+    }
+    if (robots.content !== 'index, follow') robots.content = 'index, follow';
     document.querySelectorAll('link[rel~="icon"]').forEach(link => {
       if (link.href !== icon) link.remove();
     });
