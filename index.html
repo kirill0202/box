@@ -5,6 +5,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
+    <meta name="robots" content="index, follow">
     <meta name="generator" content="Framer 72383dd" />
     <title>Бокс в Лобне для детей и взрослых — школа Максима Азимова</title>
     <link rel="canonical" href="https://azimovboxing.ru/">
@@ -9678,6 +9679,15 @@
     gap: clamp(24px, 7vh, 72px);
   }
 }
+</style><style>
+.gym-review-dots { gap: 0; }
+.gym-review-dots button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; background: transparent; }
+.gym-review-dots button::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #b8ff3c; }
+.gym-review-dots button[aria-current="true"] { background: transparent; }
+.gym-review-dots button[aria-current="true"]::after { background: #0d0d0c; }
+.gym-review-dots button:focus-visible { outline: 2px solid #405b12; outline-offset: -3px; }
+.gym-review-card { height: auto; min-height: 440px; }
+@media (max-width: 809px) { .gym-review-card { height: auto; min-height: 420px; } }
 </style></head>
   <body>
     <script
@@ -42117,6 +42127,7 @@
             .querySelectorAll('[data-framer-name="Contact Column"] h6')
             .forEach((h) => {
               if (h.textContent !== "Контакты") h.textContent = "Контакты";
+              if (h.getAttribute("aria-level") !== "2") h.setAttribute("aria-level", "2");
             });
         }
         update();
@@ -42128,5 +42139,5 @@
       })();
     </script>
     <script src="contacts.js?v=20261227"></script>
-  <script id="gym-boxing-ticker-script">(()=>{const words={"Boxing":"БОКС","Muay Thai":"ТЕХНИКА","MMA":"СИЛА","BJJ":"ВЫНОСЛИВОСТЬ","Kickboxing":"ДИСЦИПЛИНА"};function update(){document.querySelectorAll('[data-framer-name="Ticker Wrapper"] [data-framer-name]').forEach(item=>{const word=words[item.getAttribute('data-framer-name')];const h=item.querySelector('h4');if(word&&h&&h.textContent.trim()!==word)h.textContent=word})}update();new MutationObserver(update).observe(document.body,{childList:true,subtree:true,characterData:true})})();</script><script src="faq.js?v=seo20261228"></script><script src="yandex-reviews.js"></script><script src="gallery-data.js"></script><script src="school-gallery.js?v=20261228"></script><script src="hero-school.js?v=seo20261228"></script><script src="prices.js"></script><script src="school-details.js?v=seo20261228"></script><script src="final-cta.js"></script><script src="school-intro.js?v=seo20261228"></script><noscript><style>#main{display:none!important}.nojs-site{background:#0d0d0c;color:#f0ede4;font:18px/1.6 Arial,sans-serif;padding:32px 20px;min-height:100vh}.nojs-site main{max-width:900px;margin:auto}.nojs-site h1{font-size:clamp(32px,6vw,58px);line-height:1.1}.nojs-site h2{margin-top:32px}.nojs-site a{color:#b8ff3c}</style><div class="nojs-site"><main><h1>Школа бокса Максима Азимова в Лобне</h1><p>Групповые и индивидуальные тренировки по боксу для детей, подростков и взрослых.</p><p><a href="https://t.me/MAXIMUS_BOXING_COACH">Записаться на тренировку</a></p><section><h2>О школе</h2><p>В школе занимаются начинающие и те, кто хочет развивать навыки бокса. На тренировках уделяют внимание технике и поддержке каждого ученика.</p></section><section><h2>Направления</h2><p>Можно выбрать групповые занятия или персональные тренировки с тренером Максимом Азимовым. Формат занятий и стоимость уточняйте у тренера.</p></section><section><h2>Частые вопросы</h2><h3>Можно ли заниматься без опыта?</h3><p>Да, занятия подходят начинающим.</p><h3>Можно ли заниматься индивидуально?</h3><p>Да, в школе проходят персональные тренировки.</p><h3>Как записаться?</h3><p>Напишите тренеру в <a href="https://t.me/MAXIMUS_BOXING_COACH">Telegram</a>, чтобы уточнить детали и записаться.</p></section><section><h2>Контакты</h2><p>Школа находится в Лобне, Московская область. Адрес и время занятий уточняйте у тренера.</p></section></main></div></noscript><script src="school-nav.js"></script><script src="coach.js?v=seo20261228"></script><script src="site-brand.js?v=seo20261228"></script></body>
+  <script id="gym-boxing-ticker-script">(()=>{const words={"Boxing":"БОКС","Muay Thai":"ТЕХНИКА","MMA":"СИЛА","BJJ":"ВЫНОСЛИВОСТЬ","Kickboxing":"ДИСЦИПЛИНА"};function update(){document.querySelectorAll('[data-framer-name="Ticker Wrapper"] [data-framer-name]').forEach(item=>{const word=words[item.getAttribute('data-framer-name')];const h=item.querySelector('h4');if(h&&h.getAttribute('role')!=='presentation')h.setAttribute('role','presentation');if(word&&h&&h.textContent.trim()!==word)h.textContent=word})}update();new MutationObserver(update).observe(document.body,{childList:true,subtree:true,characterData:true})})();</script><script src="faq.js?v=seo20261228"></script><script src="yandex-reviews.js"></script><script src="gallery-data.js"></script><script src="school-gallery.js?v=20261228"></script><script src="hero-school.js?v=seo20261228"></script><script src="prices.js"></script><script src="school-details.js?v=seo20261228"></script><script src="final-cta.js"></script><script src="school-intro.js?v=seo20261228"></script><noscript><style>#main{display:none!important}.nojs-site{background:#0d0d0c;color:#f0ede4;font:18px/1.6 Arial,sans-serif;padding:32px 20px;min-height:100vh}.nojs-site main{max-width:900px;margin:auto}.nojs-site h1{font-size:clamp(32px,6vw,58px);line-height:1.1}.nojs-site h2{margin-top:32px}.nojs-site a{color:#b8ff3c}</style><div class="nojs-site"><main><h1>Школа бокса Максима Азимова в Лобне</h1><p>Групповые и индивидуальные тренировки по боксу для детей, подростков и взрослых.</p><p><a href="https://t.me/MAXIMUS_BOXING_COACH">Записаться на тренировку</a></p><section><h2>О школе</h2><p>В школе занимаются начинающие и те, кто хочет развивать навыки бокса. На тренировках уделяют внимание технике и поддержке каждого ученика.</p></section><section><h2>Направления</h2><p>Можно выбрать групповые занятия или персональные тренировки с тренером Максимом Азимовым. Формат занятий и стоимость уточняйте у тренера.</p></section><section><h2>Частые вопросы</h2><h3>Можно ли заниматься без опыта?</h3><p>Да, занятия подходят начинающим.</p><h3>Можно ли заниматься индивидуально?</h3><p>Да, в школе проходят персональные тренировки.</p><h3>Как записаться?</h3><p>Напишите тренеру в <a href="https://t.me/MAXIMUS_BOXING_COACH">Telegram</a>, чтобы уточнить детали и записаться.</p></section><section><h2>Контакты</h2><p>Школа находится в Лобне, Московская область. Адрес и время занятий уточняйте у тренера.</p></section></main></div></noscript><script src="school-nav.js"></script><script src="coach.js?v=seo20261228"></script><script src="site-brand.js?v=seo20261228"></script></body>
 </html>
