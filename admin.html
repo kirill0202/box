@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Редактирование стоимости — Школа бокса</title>
-  <link rel="stylesheet" href="admin.css">
-  <script src="admin.js" defer></script>
+  <link rel="stylesheet" href="admin.css?v=20261228">
+  <script src="admin.js?v=20261228" defer></script>
 </head>
 <body>
   <main>
@@ -24,6 +24,19 @@
       <div class="actions"><button class="secondary" id="add" type="button">+ Добавить карточку</button><button type="submit">Сохранить на сайте</button></div>
     </form>
     <p id="status" role="status" aria-live="polite"></p>
+    <section class="gallery-admin">
+      <h2>Фотографии школы</h2>
+      <p>Загрузите текущие фото, измените подписи или добавьте новые. Поддерживаются JPG, PNG и WebP, до 3 МБ на файл.</p>
+      <button id="load-gallery" type="button">Загрузить фотографии</button>
+      <form id="gallery-editor" hidden>
+        <div id="gallery-cards"></div>
+        <label class="upload-label" for="gallery-files">Добавить фотографии</label>
+        <input id="gallery-files" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+        <p class="hint">Удаление убирает фотографию с сайта; сам файл остаётся в репозитории.</p>
+        <button id="save-gallery" type="submit">Сохранить фотографии</button>
+      </form>
+      <p id="gallery-status" role="status" aria-live="polite"></p>
+    </section>
   </main>
 </body>
 </html>
