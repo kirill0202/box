@@ -1,5 +1,5 @@
 (() => {
-  const title = 'Школа бокса Максима Азимова в Лобне';
+  const title = 'Бокс в Лобне для детей и взрослых — школа Максима Азимова';
   const script = document.currentScript;
   const icon = new URL('assets/school/logo.jpg', script.src).href;
   function update() {

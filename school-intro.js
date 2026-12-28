@@ -4,7 +4,7 @@
     if (!original || original.previousElementSibling?.classList.contains('gym-intro')) return;
     const section = document.createElement('div');
     section.className = 'gym-intro';
-    section.innerHTML = '<p class="gym-intro-label">НАШ ПОДХОД</p><div><h2>БОКС ДЛЯ КАЖДОГО</h2><p class="gym-intro-text">Тренировки для детей и взрослых — от первых шагов до уверенной работы в ринге. Групповые и персональные занятия с вниманием к технике и прогрессу каждого.</p><ul><li>Техника</li><li>Дисциплина</li><li>Поддержка тренера</li></ul></div>';
+    section.innerHTML = '<p class="gym-intro-label">НАШ ПОДХОД</p><div><h2>БОКС ДЛЯ КАЖДОГО</h2><p class="gym-intro-text">В нашей школе бокса в Лобне занимаются дети, подростки и взрослые. Групповые и индивидуальные тренировки подходят как начинающим, так и тем, кто хочет развивать навыки бокса.</p><ul><li>Техника</li><li>Дисциплина</li><li>Поддержка тренера</li></ul></div>';
     original.before(section);
   }
   update();

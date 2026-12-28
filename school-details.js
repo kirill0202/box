@@ -16,7 +16,7 @@
   }
   function update() {
     insertBefore('[data-framer-name="Pricing Section"]', 'gym-pricing', (section) => {
-      section.innerHTML = '<div class="gym-pricing-heading"><p class="gym-detail-label">ТРЕНИРОВКИ</p><h2>СТОИМОСТЬ ЗАНЯТИЙ</h2><p>Выберите удобный формат и уточните детали у тренера.</p></div><div class="gym-pricing-grid"></div><p class="gym-pricing-note">Актуальную стоимость уточняйте у тренера.</p>';
+      section.innerHTML = '<div class="gym-pricing-heading"><p class="gym-detail-label">ТРЕНИРОВКИ</p><h2>СТОИМОСТЬ ЗАНЯТИЙ</h2><p>Выберите групповые или индивидуальные занятия боксом и уточните детали у тренера.</p></div><div class="gym-pricing-grid"></div><p class="gym-pricing-note">Актуальную стоимость уточняйте у тренера.</p>';
       const grid = section.querySelector('.gym-pricing-grid');
       prices.forEach(([title, amount, description]) => {
         const card = document.createElement('article');
