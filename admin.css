@@ -1,0 +1,25 @@
+:root { color-scheme: dark; font-family: Arial, sans-serif; background: #0d0d0c; color: #f0ede4; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 860px; margin: auto; padding: 48px 24px 80px; }
+.back { color: #b8ff3c; text-decoration: none; }
+h1 { margin: 32px 0 12px; font-size: clamp(32px, 6vw, 52px); }
+h2 { font-size: 20px; }
+p { color: #aaa69b; line-height: 1.5; }
+.access, .card { margin: 24px 0; padding: 24px; border: 1px solid #333; border-radius: 12px; background: #171716; }
+label { display: block; margin-bottom: 8px; font-size: 14px; font-weight: 700; }
+input { width: 100%; padding: 12px; border: 1px solid #555; border-radius: 8px; background: #242423; color: #fff; font: inherit; }
+input:focus-visible, button:focus-visible { outline: 2px solid #b8ff3c; outline-offset: 2px; }
+button { padding: 13px 20px; border: 0; border-radius: 8px; background: #b8ff3c; color: #0d0d0c; font: inherit; font-weight: 700; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+.access-row { display: flex; gap: 12px; }
+.access-row button { white-space: nowrap; }
+.hint { font-size: 13px; }
+.card-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.card-header h2 { margin: 0 0 20px; }
+.field { margin-bottom: 16px; }
+.secondary { background: transparent; color: #b8ff3c; border: 1px solid #b8ff3c; }
+.remove { background: transparent; color: #ff9999; padding: 8px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+#status { white-space: pre-line; }
+@media (max-width: 600px) { main { padding: 32px 16px 60px; } .access, .card { padding: 18px; } .access-row { flex-direction: column; } .actions > button { width: 100%; } }

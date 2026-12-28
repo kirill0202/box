@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Редактирование стоимости — Школа бокса</title>
+  <link rel="stylesheet" href="admin.css">
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <main>
+    <a class="back" href="./">← Вернуться на сайт</a>
+    <h1>Стоимость занятий</h1>
+    <p>Добавляйте, редактируйте и удаляйте карточки. После сохранения сайт обновится через несколько минут.</p>
+    <section class="access">
+      <h2>Доступ к редактированию</h2>
+      <p>Введите GitHub-токен с правом записи в репозиторий <strong>kirill0202/box</strong>. Он не сохраняется в браузере или в файлах сайта.</p>
+      <label for="token">GitHub-токен</label>
+      <div class="access-row"><input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="Вставьте токен"><button id="load" type="button">Загрузить карточки</button></div>
+      <p class="hint">Не отправляйте токен другим людям. После работы закройте страницу или очистите поле.</p>
+    </section>
+    <form id="editor" hidden>
+      <div id="cards"></div>
+      <div class="actions"><button class="secondary" id="add" type="button">+ Добавить карточку</button><button type="submit">Сохранить на сайте</button></div>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

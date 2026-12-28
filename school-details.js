@@ -1,11 +1,5 @@
 (() => {
-  const prices = [
-    ['Разовая групповая тренировка по боксу', '1 000 ₽', '1 занятие'],
-    ['Групповые тренировки', '5 500 ₽', '8 занятий'],
-    ['Групповые тренировки', '6 500 ₽', '12 занятий'],
-    ['Персональная тренировка с Максимом Азимовым', '3 000 ₽', 'Бокс · 1 час'],
-    ['Персональная тренировка', '2 500 ₽', 'Фитбокс · 1 занятие']
-  ];
+  const prices = Array.isArray(window.BOX_PRICES) ? window.BOX_PRICES : [];
   const benefits = [
     ['ЗАНЯТИЯ С ТРЕНЕРОМ', 'Персональные тренировки и помощь в освоении техники бокса.'],
     ['ГРУППА ИЛИ ИНДИВИДУАЛЬНО', 'Выбирайте формат занятий, который подходит именно вам.'],
@@ -22,7 +16,7 @@
   }
   function update() {
     insertBefore('[data-framer-name="Pricing Section"]', 'gym-pricing', (section) => {
-      section.innerHTML = '<div class="gym-pricing-heading"><p class="gym-detail-label">ТРЕНИРОВКИ</p><h2>СТОИМОСТЬ ЗАНЯТИЙ</h2><p>Выберите удобный формат и уточните детали у тренера.</p></div><div class="gym-pricing-grid"></div><p class="gym-pricing-note">Цены указаны по данным Яндекс Карт. Актуальную стоимость уточняйте у тренера.</p>';
+      section.innerHTML = '<div class="gym-pricing-heading"><p class="gym-detail-label">ТРЕНИРОВКИ</p><h2>СТОИМОСТЬ ЗАНЯТИЙ</h2><p>Выберите удобный формат и уточните детали у тренера.</p></div><div class="gym-pricing-grid"></div><p class="gym-pricing-note">Актуальную стоимость уточняйте у тренера.</p>';
       const grid = section.querySelector('.gym-pricing-grid');
       prices.forEach(([title, amount, description]) => {
         const card = document.createElement('article');
