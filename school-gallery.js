@@ -9,7 +9,7 @@
     (Array.isArray(window.BOX_GALLERY) ? window.BOX_GALLERY : []).forEach(photo => {
       const figure = document.createElement('figure');
       const image = document.createElement('img');
-      image.src = photo.src; image.alt = photo.alt || photo.title; image.loading = 'lazy';
+      image.src = photo.src; image.alt = photo.alt || photo.title; image.loading = 'lazy'; image.decoding = 'async';
       const caption = document.createElement('figcaption'); caption.textContent = photo.title;
       figure.append(image, caption); gallery.append(figure);
     });
