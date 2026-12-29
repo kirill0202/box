@@ -1,0 +1,9 @@
+.analytics-consent[hidden] { display: none; }
+.analytics-consent { position: fixed; z-index: 11000; right: 16px; bottom: 16px; width: min(440px, calc(100vw - 32px)); padding: 18px; box-sizing: border-box; border: 1px solid #494b44; border-radius: 12px; background: #171716; color: #f0ede4; box-shadow: 0 8px 32px #0006; font: 14px/1.45 Arial, sans-serif; }
+.analytics-consent p { margin: 0 0 14px; }
+.analytics-consent-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.analytics-consent-actions button { padding: 10px 16px; border: 1px solid #b8ff3c; border-radius: 8px; background: #b8ff3c; color: #0d0d0c; font: inherit; font-weight: 700; cursor: pointer; }
+.analytics-consent-actions button[data-consent="reject"] { background: transparent; color: #f0ede4; }
+.analytics-consent-settings { padding: 4px; border: 0; background: transparent; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+.analytics-consent button:focus-visible, .analytics-consent-settings:focus-visible { outline: 2px solid #b8ff3c; outline-offset: 3px; }
+@media (max-width: 480px) { .analytics-consent { right: 12px; bottom: 12px; width: calc(100vw - 24px); } }

@@ -16,6 +16,7 @@
   }
   function update() {
     insertBefore('[data-framer-name="Pricing Section"]', 'gym-pricing', (section) => {
+      section.dataset.analyticsView = 'click_prices';
       section.innerHTML = '<div class="gym-pricing-heading"><p class="gym-detail-label">ТРЕНИРОВКИ</p><h2>СТОИМОСТЬ ЗАНЯТИЙ</h2><p>Выберите групповые или индивидуальные занятия боксом и уточните детали у тренера.</p></div><div class="gym-pricing-grid"></div><p class="gym-pricing-note">Актуальную стоимость уточняйте у тренера.</p>';
       const grid = section.querySelector('.gym-pricing-grid');
       prices.forEach(([title, amount, description]) => {
@@ -24,7 +25,7 @@
         const heading = document.createElement('h3'); heading.textContent = title;
         const price = document.createElement('strong'); price.textContent = amount;
         const detail = document.createElement('p'); detail.textContent = description;
-        const link = document.createElement('a'); link.href = 'https://t.me/MAXIMUS_BOXING_COACH'; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = 'Записаться';
+        const link = document.createElement('a'); link.dataset.analyticsGoal = 'click_registration'; link.href = 'https://t.me/MAXIMUS_BOXING_COACH'; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = 'Записаться';
         card.append(heading, price, detail, link); grid.append(card);
       });
     });

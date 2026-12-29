@@ -22,6 +22,7 @@
           let label, href;
           if (text.includes("enroll") || text.includes("записаться")) {
             label = "Записаться";
+            link.dataset.analyticsGoal = "click_registration";
             href = "https://t.me/MAXIMUS_BOXING_COACH";
             link.target = "_blank";
             link.rel = "noopener noreferrer";

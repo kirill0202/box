@@ -21,6 +21,7 @@
       const labels = link.querySelectorAll('p');
       const text = link.textContent.toLowerCase();
       if (text.includes('enroll') || text.includes('записаться')) {
+        link.dataset.analyticsGoal = 'click_registration';
         labels.forEach(label => setText(label, 'Записаться'));
         if (link.getAttribute('href') !== 'https://t.me/MAXIMUS_BOXING_COACH') link.href = 'https://t.me/MAXIMUS_BOXING_COACH';
         link.target = '_blank'; link.rel = 'noopener noreferrer';
